@@ -1,1 +1,2 @@
-# DAA-PRACTICALS-ALL-C-
+# DAA-Lab
+Implementation of DAA algorithms using Python/C++/Java.
